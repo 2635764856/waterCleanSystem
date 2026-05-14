@@ -1,0 +1,43 @@
+<RCC>
+    <qresource prefix="/">
+        <file>PlayGround/dataChart.qml</file>
+        <file>PlayGround/facCleanStep.qml</file>
+        <file>PlayGround/mainPage.qml</file>
+        <file>PlayGround/trashWaterCleanStep.qml</file>
+        <file>PlayGround/waterCleanStep.qml</file>
+        <file>SelfDesignedParts/Arrow.qml</file>
+        <file>SelfDesignedParts/Batterry.qml</file>
+        <file>SelfDesignedParts/CarbonFilter.qml</file>
+        <file>SelfDesignedParts/IronCarbonTower.qml</file>
+        <file>SelfDesignedParts/LightGenerator.qml</file>
+        <file>SelfDesignedParts/MbrReactor.qml</file>
+        <file>SelfDesignedParts/MidLayer.qml</file>
+        <file>SelfDesignedParts/PipeValve.qml</file>
+        <file>SelfDesignedParts/Pump.qml</file>
+        <file>SelfDesignedParts/UasbCreator.qml</file>
+        <file>SelfDesignedParts/WaterHeater.qml</file>
+        <file>SelfDesignedParts/WaterTank.qml</file>
+        <file>SelfDesignedParts/WaterKpiCard.qml</file>
+        <file>SelfDesignedParts/ComplianceBorad.qml</file>
+        <file>SelfDesignedParts/ComsumptionBorad.qml</file>
+        <file>SelfDesignedParts/AlarmBanner.qml</file>
+        <file>SelfDesignedParts/EquipmentBorad.qml</file>
+        <file>PlayGround/cleanStepOverall.qml</file>
+        <file>SelfDesignedParts/MonitorOverAllDashBorad.qml</file>
+        <file>MonitorDataTable/FacWaterInData.qml</file>
+        <file>MonitorDataTable/FacWaterDuringData.qml</file>
+        <file>MonitorDataTable/FacWaterOutData.qml</file>
+        <file>MonitorDataTable/PreTreatmentData.qml</file>
+        <file>MonitorDataTable/UasbHeatingData.qml</file>
+        <file>MonitorDataTable/AoNitrigenData.qml</file>
+        <file>MonitorDataTable/MbrBranceData.qml</file>
+        <file>PlayGround/historyData.qml</file>
+        <file>HistoryDataChart/CodChart.qml</file>
+        <file>HistoryDataChart/WaterInOutData.qml</file>
+        <file>HistoryDataChart/TmpChart.qml</file>
+        <file>HistoryDataChart/DoChart.qml</file>
+        <file>HistoryDataChart/TempChart.qml</file>
+        <file>PlayGround/alarmHistory.qml</file>
+        <file>PlayGround/logDisplay.qml</file>
+    </qresource>
+</RCC>

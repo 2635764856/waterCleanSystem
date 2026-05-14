@@ -1,0 +1,13 @@
+<RCC>
+    <qresource prefix="/">
+        <file>devicePic/IronCarbonTower.png</file>
+        <file>devicePic/LightGenerator.png</file>
+        <file>devicePic/MbrReactor.png</file>
+        <file>devicePic/MidLayer.png</file>
+        <file>devicePic/PipeValve.png</file>
+        <file>devicePic/Pump.png</file>
+        <file>devicePic/UasbCreator.png</file>
+        <file>devicePic/WaterHeater.png</file>
+        <file>devicePic/WaterTank.png</file>
+    </qresource>
+</RCC>

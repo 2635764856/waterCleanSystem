@@ -1,0 +1,8 @@
+{
+  "name": "water-clean-system",
+  "version-string": "0.1.0",
+  "dependencies": [
+    "libmodbus"
+  ],
+  "builtin-baseline": "bc71aa640f89933294f16e004b212c7fd3183eed"
+}

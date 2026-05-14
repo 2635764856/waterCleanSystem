@@ -1,0 +1,36 @@
+# ── Qt / qmake 构建产物 ──
+Makefile
+Makefile.Debug
+Makefile.Release
+.qmake.stash
+object_script.*
+*.pro.user
+*.pro.user.*
+
+# ── 由 .ui 生成的 ui_*.h ──
+ui_*.h
+
+# ── 编译输出目录 ──
+debug/
+release/
+
+# ── vcpkg 包管理缓存 ──
+vcpkg_installed/
+
+# ── 运行时生成文件 ──
+*.log
+
+# ── IDE / 编辑器 ──
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── 打包 / 压缩 ──
+*.zip
+*.7z
+*.tar.gz
